@@ -1,0 +1,25 @@
+{
+  "name": "thiep-cuoi-online",
+  "version": "1.0.0",
+  "description": "Trang landing page thiệp cưới online hiện đại và tinh tế",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "wedding",
+    "invitation",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "aos": "^2.3.4",
+    "swiper": "^11.0.5"
+  }
+}
